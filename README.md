@@ -1,4 +1,4 @@
-# 🚀 AWS DevOps Zero to Hero – 30 Days Learning Challenge
+## AWS DevOps Zero to Hero – 30 Days Learning Challenge
 
 Welcome to my personal **AWS DevOps Zero to Hero** journey! This repository documents my 30-day challenge to deepen my skills in **Amazon Web Services (AWS)** from the perspective of a **DevOps Engineer**.
 
@@ -6,7 +6,7 @@ Inspired by a structured learning plan, this challenge includes practical projec
 
 ---
 
-## 👨‍💻 About This Challenge
+##  About This Challenge
 
 As a **Cloud/DevOps Engineer**, I'm committed to continuously expanding my cloud skills and gaining hands-on experience with AWS services. Over the next 30 days, I will:
 
@@ -18,7 +18,7 @@ As a **Cloud/DevOps Engineer**, I'm committed to continuously expanding my cloud
 
 ---
 
-## 🗓️ 30-Day AWS DevOps Learning Plan
+##  30-Day AWS DevOps Learning Plan
 
 Each day focuses on specific AWS services or concepts along with practical implementations. I will be updating this repository with code, configurations, notes, and reflections as I progress.
 
